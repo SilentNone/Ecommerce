@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
+import { Eye, EyeOff } from "lucide-react";
 import toast from "react-hot-toast";
 import { login, clearAuthError } from "../redux/slices/authSlice";
 import { isValidEmail } from "../utils/validators";
@@ -9,6 +10,7 @@ function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [formError, setFormError] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
 
   const dispatch = useDispatch();
   const navigate = useNavigate();
@@ -39,8 +41,7 @@ function Login() {
     try {
       const loggedIn = await dispatch(login({ email, password })).unwrap();
       toast.success(`Welcome back, ${loggedIn.name}`);
-    } catch {
-    }
+    } catch {}
   };
 
   return (
@@ -60,14 +61,27 @@ function Login() {
           required
           className="w-full rounded-lg bg-white/10 px-4 py-3 text-white outline-none"
         />
-        <input
-          type="password"
-          placeholder="Password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-          className="w-full rounded-lg bg-white/10 px-4 py-3 text-white outline-none"
-        />
+
+        <div className="relative">
+          <input
+            type={showPassword ? "text" : "password"}
+            placeholder="Password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            required
+            className="w-full rounded-lg bg-white/10 px-4 py-3 pr-12 text-white outline-none"
+          />
+
+          <button
+            type="button"
+            onClick={() => setShowPassword(!showPassword)}
+            className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+            aria-label={showPassword ? "Hide password" : "Show password"}
+          >
+            {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+          </button>
+        </div>
+
         <button
           type="submit"
           disabled={loading}

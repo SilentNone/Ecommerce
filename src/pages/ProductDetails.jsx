@@ -23,7 +23,9 @@ function ProductDetails() {
 
   const { products, loading, error } = useSelector((state) => state.products);
 
-  const product = products.find((item) => String(item.id) === id);
+  const product = products.find(
+    (item) => String(item.id) === id && item.isDeleted !== true,
+  );
 
   const isWishlisted = useSelector((state) =>
     state.wishlist.items.some((item) => String(item.id) === id),

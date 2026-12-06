@@ -10,6 +10,7 @@ import {
   Users,
   ClipboardList,
   LayoutDashboard,
+  UserRound,
 } from "lucide-react";
 
 const links = [
@@ -32,6 +33,11 @@ const links = [
     name: "Orders",
     path: "/admin/orders",
     icon: ClipboardList,
+  },
+  {
+    name: "Profile",
+    path: "/admin/profile",
+    icon: UserRound,
   },
 ];
 
@@ -56,6 +62,7 @@ function AdminLayout() {
 
         {links.map((link) => {
           const Icon = link.icon;
+
           return (
             <NavLink
               key={link.name}
@@ -81,13 +88,26 @@ function AdminLayout() {
           <h2 className="font-semibold text-violet-300">
             Welcome, {admin?.name}
           </h2>
-          <button
-            onClick={handleLogout}
-            aria-label="Logout"
-            className="rounded-lg p-2 text-gray-400 transition-colors hover:bg-white/10 hover:text-white"
-          >
-            <LogOut size={20} />
-          </button>
+
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => navigate("/admin/profile")}
+              aria-label="Profile"
+              title="Profile"
+              className="rounded-lg p-2 text-gray-400 transition-colors hover:bg-white/10 hover:text-white"
+            >
+              <UserRound size={20} />
+            </button>
+
+            <button
+              onClick={handleLogout}
+              aria-label="Logout"
+              title="Logout"
+              className="rounded-lg p-2 text-gray-400 transition-colors hover:bg-white/10 hover:text-white"
+            >
+              <LogOut size={20} />
+            </button>
+          </div>
         </header>
 
         <main className="flex-1 p-6">

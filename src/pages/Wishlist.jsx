@@ -20,7 +20,8 @@ function Wishlist() {
 
     requireAuth(() => {
       const inCart =
-        cartItems.find((item) => item.id === product.id)?.quantity || 0;
+        cartItems.find((item) => String(item.productId) === String(product.id))
+          ?.quantity || 0;
 
       if (
         typeof product.stockQuantity === "number" &&

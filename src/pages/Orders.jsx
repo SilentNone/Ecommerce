@@ -8,19 +8,49 @@ import {
   removeOrder,
 } from "../redux/slices/orderSlice";
 
+function getStatusColor(status) {
+  switch (status) {
+    case "placed":
+    case "pending":
+      return "text-yellow-400";
+    case "processing":
+      return "text-blue-400";
+    case "shipped":
+      return "text-purple-400";
+    case "delivered":
+      return "text-green-400";
+    case "cancelled":
+      return "text-red-400";
+    default:
+      return "text-gray-400";
+  }
+}
+
 function Orders() {
   const dispatch = useDispatch();
   const user = useSelector((state) => state.auth.user);
   const { orders, loading } = useSelector((state) => state.orders);
 
   useEffect(() => {
-    dispatch(getOrders(user.id));
-  }, [dispatch, user.id]);
+    if (!user?.id) return;
 
-  const myOrders = orders.filter((order) => order.userId === user.id).reverse();
+    dispatch(getOrders(user.id));
+
+    const interval = setInterval(() => {
+      dispatch(getOrders(user.id));
+    }, 5000);
+
+    return () => clearInterval(interval);
+  }, [dispatch, user?.id]);
+
+  const myOrders = orders
+    .filter((order) => order.userId === user?.id)
+    .slice()
+    .reverse();
 
   const handleCancel = async (order) => {
     if (!window.confirm("Cancel this order?")) return;
+
     try {
       await dispatch(cancelOrder(order.id)).unwrap();
       toast.success("Order cancelled");
@@ -78,63 +108,74 @@ function Orders() {
       )}
 
       <div className="mt-8 space-y-5">
-        {myOrders.map((order) => (
-          <div
-            key={order.id}
-            className="rounded-2xl border border-white/10 bg-zinc-900/50 p-6"
-          >
-            <div className="flex flex-wrap justify-between gap-2 text-sm text-gray-400">
-              <span>Order {order.id}</span>
-              <span>{new Date(order.date).toLocaleDateString("en-IN")}</span>
-              <span
-                className={`capitalize ${
-                  order.status === "cancelled"
-                    ? "text-red-400"
-                    : "text-violet-400"
-                }`}
-              >
-                {order.status}
-              </span>
-            </div>
+        {myOrders.map((order) => {
+          const estimatedDate = new Date(order.date);
+          estimatedDate.setDate(estimatedDate.getDate() + 5);
 
-            {order.items.map((item) => (
-              <div
-                key={item.id}
-                className="flex justify-between py-2 text-gray-300"
-              >
+          return (
+            <div
+              key={order.id}
+              className="rounded-2xl border border-white/10 bg-zinc-900/50 p-6"
+            >
+              <div className="flex flex-wrap justify-between gap-2 text-sm text-gray-400">
+                <span>Order {order.id}</span>
+
                 <span>
-                  {item.name} x {item.quantity}
+                  Ordered: {new Date(order.date).toLocaleDateString("en-IN")}
                 </span>
-                <span>
-                  ₹{(item.price * item.quantity).toLocaleString("en-IN")}
+
+                <span className={`capitalize ${getStatusColor(order.status)}`}>
+                  {order.status}
                 </span>
               </div>
-            ))}
 
-            <div className="mt-3 flex justify-between border-t border-white/10 pt-3 font-bold">
-              <span>Total</span>
-              <span>₹{order.total.toLocaleString("en-IN")}</span>
+              {order.status !== "delivered" && order.status !== "cancelled" && (
+                <p className="mt-3 text-sm text-green-400">
+                  Estimated delivery:{" "}
+                  {estimatedDate.toLocaleDateString("en-IN")}
+                </p>
+              )}
+
+              {order.items.map((item) => (
+                <div
+                  key={item.productId || item.id}
+                  className="flex justify-between py-2 text-gray-300"
+                >
+                  <span>
+                    {item.name} x {item.quantity}
+                  </span>
+
+                  <span>
+                    ₹{(item.price * item.quantity).toLocaleString("en-IN")}
+                  </span>
+                </div>
+              ))}
+
+              <div className="mt-3 flex justify-between border-t border-white/10 pt-3 font-bold">
+                <span>Total</span>
+                <span>₹{order.total.toLocaleString("en-IN")}</span>
+              </div>
+
+              {(order.status === "placed" || order.status === "pending") && (
+                <button
+                  onClick={() => handleCancel(order)}
+                  className="mt-4 rounded-lg border border-red-400/40 px-4 py-2 text-sm text-red-400 transition hover:bg-red-500/10"
+                >
+                  Cancel Order
+                </button>
+              )}
+
+              {order.status === "cancelled" && (
+                <button
+                  onClick={() => handleRemove(order)}
+                  className="mt-4 rounded-lg border border-white/20 px-4 py-2 text-sm text-gray-400 transition hover:bg-white/10"
+                >
+                  Remove from history
+                </button>
+              )}
             </div>
-
-            {order.status === "placed" && (
-              <button
-                onClick={() => handleCancel(order)}
-                className="mt-4 rounded-lg border border-red-400/40 px-4 py-2 text-sm text-red-400 transition hover:bg-red-500/10"
-              >
-                Cancel Order
-              </button>
-            )}
-
-            {order.status === "cancelled" && (
-              <button
-                onClick={() => handleRemove(order)}
-                className="mt-4 rounded-lg border border-white/20 px-4 py-2 text-sm text-gray-400 transition hover:bg-white/10"
-              >
-                Remove from history
-              </button>
-            )}
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

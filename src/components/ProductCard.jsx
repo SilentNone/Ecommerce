@@ -17,12 +17,15 @@ function ProductCard({ product }) {
   const priceUnavailable = !product.price || product.price <= 0;
 
   const isWishlisted = useSelector((state) =>
-    state.wishlist.items.some((item) => item.id === product.id),
+    state.wishlist.items.some((item) => String(item.id) === String(product.id)),
   );
 
+  // Cart items use productId, not id
   const cartQty = useSelector(
     (state) =>
-      state.cart.items.find((item) => item.id === product.id)?.quantity || 0,
+      state.cart.items.find(
+        (item) => String(item.productId) === String(product.id),
+      )?.quantity || 0,
   );
 
   const handleWishlist = () => {
@@ -46,6 +49,7 @@ function ProductCard({ product }) {
         toast.error(`Only ${product.stockQuantity} available`);
         return;
       }
+
       dispatch(addToCart(product));
       toast.success("Added to cart");
     });
@@ -112,7 +116,9 @@ function ProductCard({ product }) {
           </span>
 
           <span
-            className={`text-xs ${outOfStock ? "text-gray-500" : "text-gray-300"}`}
+            className={`text-xs ${
+              outOfStock ? "text-gray-500" : "text-gray-300"
+            }`}
           >
             {outOfStock ? "Out of stock" : "In stock"}
           </span>

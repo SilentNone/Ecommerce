@@ -7,7 +7,7 @@
       "sku": "K2-A1",
       "category": "keyboards",
       "subCategory": "wireless",
-      "price": 9000,
+      "price": 8999,
       "originalPrice": 25800,
       "discount": 65,
       "rating": 5,
@@ -17,11 +17,9 @@
       "image": "/images/keychron-k2.jpg",
       "images": [],
       "description": "Wireless mechanical keyboard with white backlight.",
-      "switches": [
-        "Gateron G Pro Red",
-        "Gateron G Pro Brown"
-      ],
-      "colors": []
+      "switches": ["Gateron G Pro Red", "Gateron G Pro Brown"],
+      "colors": [],
+      "isDeleted": false
     },
     {
       "id": "2",
@@ -40,12 +38,8 @@
       "image": "/images/keychron-k2-he.jpg",
       "images": [],
       "description": "Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches.",
-      "switches": [
-        "Gateron Double-Rail Magnetic Nebula Switch"
-      ],
-      "colors": [
-        "Black"
-      ]
+      "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+      "colors": ["Black"]
     },
     {
       "id": "3",
@@ -64,13 +58,8 @@
       "image": "/images/keychron-k10-he.jpg",
       "images": [],
       "description": "Full-size Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches, available in Black and White.",
-      "switches": [
-        "Gateron Double-Rail Magnetic Nebula Switch"
-      ],
-      "colors": [
-        "Black",
-        "White"
-      ]
+      "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+      "colors": ["Black", "White"]
     },
     {
       "id": "4",
@@ -89,9 +78,7 @@
       "image": "/images/keychron-c3-pro.jpg",
       "images": [],
       "description": "Wired QMK custom mechanical keyboard with RGB backlight, hot-swappable, with Keychron Super Red switches.",
-      "switches": [
-        "Keychron Super Red Switch"
-      ],
+      "switches": ["Keychron Super Red Switch"],
       "colors": []
     },
     {
@@ -112,9 +99,7 @@
       "images": [],
       "description": "Keychron M5 Wireless Ergonomic Mouse has the best PixArt 3950 sensor. It supports 2.4 GHz, Bluetooth, and a USB wired connection. Sensor: PixArt 3950 (8K Polling Rate).",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "6",
@@ -134,9 +119,7 @@
       "images": [],
       "description": "Coiled aviator cable available in two connector options, with Straight Connector in Black.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "7",
@@ -156,9 +139,7 @@
       "images": [],
       "description": "Add an extra pop to your desk with POP Icon Keys, a compact keyboard with a bold aesthetic, great comfy typing, and customizable Action Keys.",
       "switches": [],
-      "colors": [
-        "Rose & Off White"
-      ]
+      "colors": ["Rose & Off White"]
     },
     {
       "id": "8",
@@ -178,9 +159,7 @@
       "images": [],
       "description": "A minimalist keyboard made for Apple creators. A smaller form factor and smarter keys result in a mightier way to create, make, and do.",
       "switches": [],
-      "colors": [
-        "Pale Gray"
-      ]
+      "colors": ["Pale Gray"]
     },
     {
       "id": "9",
@@ -200,9 +179,7 @@
       "images": [],
       "description": "A quiet, easy-to-use keyboard with a built-in touchpad, plus all the hotkeys Windows and Android users know and love. Complete with media controls that make navigating your PC-controlled TV a breeze.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "10",
@@ -222,9 +199,7 @@
       "images": [],
       "description": "High-performance wireless mouse with customizable haptic feedback, Actions Ring shortcuts, MagSpeed scroll wheel and 8K DPI any-surface tracking, including on glass. Customizable with Logi Options+.",
       "switches": [],
-      "colors": [
-        "White Silver"
-      ]
+      "colors": ["White Silver"]
     },
     {
       "id": "11",
@@ -243,12 +218,8 @@
       "image": "/images/aula-l99.jpg",
       "images": [],
       "description": "Tri-mode wireless mechanical gaming keyboard with a smart touch screen, 84 keys, 4.0 mm total key travel and an 8000 mAh rechargeable battery.",
-      "switches": [
-        "Caramel Latte Switch"
-      ],
-      "colors": [
-        "Black+Red"
-      ]
+      "switches": ["Caramel Latte Switch"],
+      "colors": ["Black+Red"]
     },
     {
       "id": "12",
@@ -267,12 +238,8 @@
       "image": "/images/aula-f108pro.jpg",
       "images": [],
       "description": "Full-size tri-mode mechanical gaming keyboard with 104 keys, a screen and a knob. Connects via Type-C wired, 2.4G wireless or Bluetooth, with an 8000 mAh rechargeable battery.",
-      "switches": [
-        "Nimbus Switch"
-      ],
-      "colors": [
-        "Gradient Gray"
-      ]
+      "switches": ["Nimbus Switch"],
+      "colors": ["Gradient Gray"]
     },
     {
       "id": "13",
@@ -291,12 +258,8 @@
       "image": "/images/aula-f75-ultra.jpg",
       "images": [],
       "description": "75% tri-mode RGB wireless mechanical gaming keyboard with QMK/VIA support, 80 keys and a 10,000 mAh rechargeable battery.",
-      "switches": [
-        "Matcha Latte V2 Switch"
-      ],
-      "colors": [
-        "White+Blue"
-      ]
+      "switches": ["Matcha Latte V2 Switch"],
+      "colors": ["White+Blue"]
     },
     {
       "id": "14",
@@ -315,12 +278,8 @@
       "image": "/images/aula-f75.jpg",
       "images": [],
       "description": "75% tri-mode mechanical gaming keyboard with a knob, pluggable switches, side-printed illuminated see-through keycaps and switchable RGB lighting effects. Type-C wired, 2.4G wireless and Bluetooth.",
-      "switches": [
-        "Star-Vector (Seiya) Switch"
-      ],
-      "colors": [
-        "Black Contour"
-      ]
+      "switches": ["Star-Vector (Seiya) Switch"],
+      "colors": ["Black Contour"]
     },
     {
       "id": "15",
@@ -339,12 +298,8 @@
       "image": "/images/aula-f75-he.jpg",
       "images": [],
       "description": "75% compact layout with 80 keys and Hall Effect magnetic switches. Rapid Trigger, SOCD and adjustable actuation, tri-mode (2.4GHz, Bluetooth 5.0, USB-C), up to 8000Hz wired polling rate and a 4000 mAh battery.",
-      "switches": [
-        "Black King Magnetic Switch"
-      ],
-      "colors": [
-        "Black+Grey+White"
-      ]
+      "switches": ["Black King Magnetic Switch"],
+      "colors": ["Black+Grey+White"]
     },
     {
       "id": "16",
@@ -363,12 +318,8 @@
       "image": "/images/aula-f99.jpg",
       "images": [],
       "description": "Full-size tri-mode mechanical gaming keyboard with 99 keys, pluggable mechanical switches, switchable RGB lighting effects and 2 x 4000 mAh rechargeable batteries.",
-      "switches": [
-        "Graywood Switch"
-      ],
-      "colors": [
-        "Grey White"
-      ]
+      "switches": ["Graywood Switch"],
+      "colors": ["Grey White"]
     },
     {
       "id": "17",
@@ -387,12 +338,8 @@
       "image": "/images/aula-f87.jpg",
       "images": [],
       "description": "87-key tri-mode RGB mechanical gaming keyboard with side-printed illuminated see-through keycaps, 4.0 mm total travel and a 4000 mAh rechargeable battery.",
-      "switches": [
-        "Space Crystal Switch"
-      ],
-      "colors": [
-        "Gradient Gray"
-      ]
+      "switches": ["Space Crystal Switch"],
+      "colors": ["Gradient Gray"]
     },
     {
       "id": "18",
@@ -412,9 +359,7 @@
       "images": [],
       "description": "Gaming and computer chair with adjustable nylon armrests with soft pad, locking-tilt butterfly mechanism and gas lift function. Elastic fabric surface, 52 cm seat width, 45-55 cm seat height.",
       "switches": [],
-      "colors": [
-        "Black+Blue"
-      ]
+      "colors": ["Black+Blue"]
     },
     {
       "id": "19",
@@ -434,9 +379,7 @@
       "images": [],
       "description": "Tri-mode wireless gaming mouse for PC, laptop and Mac with Bluetooth 5.3, 2.4GHz and USB Type-C. Dynamic RGB lighting, up to 12,000 DPI with 6 adjustable levels, 7 buttons (6 programmable) and programmable driver software. Sensor: PAW3311 Optical Gaming Sensor.",
       "switches": [],
-      "colors": [
-        "White"
-      ]
+      "colors": ["White"]
     },
     {
       "id": "20",
@@ -456,9 +399,7 @@
       "images": [],
       "description": "Ultra-lightweight wireless and Bluetooth gaming mouse with adjustable DPI (800/1200/1600), 4 buttons, 400 mAh battery and Type-C charging. Approx. 65 g including receiver.",
       "switches": [],
-      "colors": [
-        "Purple"
-      ]
+      "colors": ["Purple"]
     },
     {
       "id": "21",
@@ -478,9 +419,7 @@
       "images": [],
       "description": "Wired right-handed gaming mouse with adjustable DPI (800/1000/1200), 4 keys, USB 2.0 connection and 125Hz polling rate. 108 g with a 1.5 m cable.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "22",
@@ -500,9 +439,7 @@
       "images": [],
       "description": "Tri-mode wireless gaming mouse for PC, laptop and Mac with Bluetooth 5.3, 2.4GHz and USB Type-C. Dynamic RGB lighting, up to 12,000 DPI with 6 adjustable levels, 7 buttons (6 programmable) and programmable driver software. Sensor: PAW3311 Optical Gaming Sensor.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "23",
@@ -522,9 +459,7 @@
       "images": [],
       "description": "RGB wired gaming headset with adjustable mic, 50mm speakers, 20Hz-20KHz frequency response, adjustable headband and a 2.1 m cable (3.5mm x2 + USB).",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "24",
@@ -544,9 +479,7 @@
       "images": [],
       "description": "Wired RGB gaming headset with 50mm drivers, 20Hz-20kHz frequency range, ear cup volume control and a 1.8 m cable (3.5mm x2 + USB for backlight). Without software.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "25",
@@ -566,9 +499,7 @@
       "images": [],
       "description": "80 PBT sublimation keycaps with a matte finish, compatible with all AULA F75 series keyboards. Keycaps only; non-returnable.",
       "switches": [],
-      "colors": [
-        "Black Contour"
-      ]
+      "colors": ["Black Contour"]
     },
     {
       "id": "26",
@@ -588,9 +519,7 @@
       "images": [],
       "description": "130 PBT sublimation keycaps with a matte finish, compatible with all kinds of keyboard. Keycaps only; non-returnable.",
       "switches": [],
-      "colors": [
-        "Cloud Wangwang"
-      ]
+      "colors": ["Cloud Wangwang"]
     },
     {
       "id": "27",
@@ -610,9 +539,7 @@
       "images": [],
       "description": "130 PBT sublimation comic keycaps with a matte finish, compatible with all kinds of keyboard. Keycaps only; non-returnable.",
       "switches": [],
-      "colors": [
-        "Comic"
-      ]
+      "colors": ["Comic"]
     },
     {
       "id": "28",
@@ -632,9 +559,7 @@
       "images": [],
       "description": "119 PBT sublimation pudding keycaps in mixed colours with a matte finish, compatible with all sizes of keyboard. Keycaps only; non-returnable.",
       "switches": [],
-      "colors": [
-        "Mixcolor"
-      ]
+      "colors": ["Mixcolor"]
     },
     {
       "id": "29",
@@ -654,9 +579,7 @@
       "images": [],
       "description": "GravaStar Mercury V60 Ultra gaming keyboard in Obsidian Black.",
       "switches": [],
-      "colors": [
-        "Obsidian Black"
-      ]
+      "colors": ["Obsidian Black"]
     },
     {
       "id": "30",
@@ -676,9 +599,7 @@
       "images": [],
       "description": "GravaStar Mercury K98 Pro 98% gaming keyboard in Phantom Black.",
       "switches": [],
-      "colors": [
-        "Phantom Black"
-      ]
+      "colors": ["Phantom Black"]
     },
     {
       "id": "31",
@@ -701,10 +622,7 @@
       ],
       "description": "Wireless gaming headset with ANC, available in Black and Silver. Pre-order.",
       "switches": [],
-      "colors": [
-        "Black",
-        "Silver"
-      ],
+      "colors": ["Black", "Silver"],
       "preOrder": true
     },
     {
@@ -725,9 +643,7 @@
       "images": [],
       "description": "GravaStar Mercury K1 Pro gaming keyboard in Ghost Silver.",
       "switches": [],
-      "colors": [
-        "Ghost Silver"
-      ]
+      "colors": ["Ghost Silver"]
     },
     {
       "id": "33",
@@ -747,10 +663,7 @@
       "images": [],
       "description": "Mecha-inspired desktop headset stand, available in Black and Silver. Pre-order.",
       "switches": [],
-      "colors": [
-        "Black",
-        "Silver"
-      ],
+      "colors": ["Black", "Silver"],
       "preOrder": true
     },
     {
@@ -793,9 +706,7 @@
       "images": [],
       "description": "GravaStar Mercury V60 Pro Special Edition gaming keyboard in Cyber Frost Black.",
       "switches": [],
-      "colors": [
-        "Cyber Frost Black"
-      ]
+      "colors": ["Cyber Frost Black"]
     },
     {
       "id": "36",
@@ -818,9 +729,7 @@
       ],
       "description": "GravaStar Mercury X Pro Special Edition gaming mouse in Neon Graffiti.",
       "switches": [],
-      "colors": [
-        "Neon Graffiti"
-      ]
+      "colors": ["Neon Graffiti"]
     },
     {
       "id": "37",
@@ -840,9 +749,7 @@
       "images": [],
       "description": "GravaStar Mercury M2 gaming mouse in Stealth Black.",
       "switches": [],
-      "colors": [
-        "Stealth Black"
-      ]
+      "colors": ["Stealth Black"]
     },
     {
       "id": "38",
@@ -862,9 +769,7 @@
       "images": [],
       "description": "Wired gaming mouse with ergonomic design, 26K DPI optical sensor, 11 programmable buttons, HyperScroll tilt wheel and Chroma RGB lighting.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "39",
@@ -884,9 +789,7 @@
       "images": [],
       "description": "Wired ergonomic gaming mouse with a true 6400 DPI optical sensor, 5 Hyper Response buttons and 10 million click durability.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "40",
@@ -906,9 +809,7 @@
       "images": [],
       "description": "Large gaming mouse pad with stitched edges, waterproof surface and non-slip base, for gaming and office use.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "41",
@@ -947,12 +848,8 @@
       "image": "/images/kreo-swarm-75.jpg",
       "images": [],
       "description": "Wireless gaming keyboard with a metal volume knob and pre-lubed switches. macOS compatible.",
-      "switches": [
-        "Kreo Starling - Linear"
-      ],
-      "colors": [
-        "White Purple"
-      ]
+      "switches": ["Kreo Starling - Linear"],
+      "colors": ["White Purple"]
     },
     {
       "id": "43",
@@ -972,9 +869,7 @@
       "images": [],
       "description": "Wireless gaming keyboard, macOS compatible. The all-white version is currently sold out.",
       "switches": [],
-      "colors": [
-        "All White"
-      ]
+      "colors": ["All White"]
     },
     {
       "id": "44",
@@ -994,9 +889,7 @@
       "images": [],
       "description": "Wired RGB mechanical gaming keyboard with a 75 keys layout. macOS compatible. Currently sold out.",
       "switches": [],
-      "colors": [
-        "White Purple"
-      ]
+      "colors": ["White Purple"]
     },
     {
       "id": "45",
@@ -1016,9 +909,7 @@
       "images": [],
       "description": "Lightweight wired RGB gaming mouse. macOS compatible.",
       "switches": [],
-      "colors": [
-        "White"
-      ]
+      "colors": ["White"]
     },
     {
       "id": "46",
@@ -1038,9 +929,7 @@
       "images": [],
       "description": "Wireless RGB gaming mouse. macOS compatible.",
       "switches": [],
-      "colors": [
-        "White"
-      ]
+      "colors": ["White"]
     },
     {
       "id": "47",
@@ -1080,9 +969,7 @@
       "images": [],
       "description": "Dynamic microphone, also available in a boom arm combo.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "49",
@@ -1142,9 +1029,7 @@
       "images": [],
       "description": "Wireless PC gaming controller.",
       "switches": [],
-      "colors": [
-        "Purple"
-      ]
+      "colors": ["Purple"]
     },
     {
       "id": "52",
@@ -1164,9 +1049,7 @@
       "images": [],
       "description": "Wireless PC gaming controller in black.",
       "switches": [],
-      "colors": [
-        "Black"
-      ]
+      "colors": ["Black"]
     },
     {
       "id": "53",
@@ -1244,7 +1127,8 @@
       "email": "vishnu@gmail.com",
       "password": "123456789o",
       "phone": "7592847957",
-      "id": "9_ku8DiMb04"
+      "id": "9_ku8DiMb04",
+      "blocked": false
     },
     {
       "name": "ajmal",
@@ -1257,21 +1141,398 @@
     {
       "name": "Adil",
       "email": "adil@gmail.com",
-      "password": "Hpk989560",
+      "password": "adil@1234",
       "phone": "9896231456",
-      "id": "Z82jT4VR4R4"
+      "id": "Z82jT4VR4R4",
+      "blocked": false
     },
     {
       "name": "Admin",
       "email": "admin@gmail.com",
-      "password": "admin@123",
+      "password": "apk@123",
       "phone": "9744261969",
       "role": "admin",
       "id": "adminmain"
+    },
+    {
+      "name": "Sanath Raghavan",
+      "email": "sanath@gmail.com",
+      "password": "sanath1234",
+      "phone": "7246526272",
+      "id": "T6CPlKyeiys",
+      "blocked": false
+    },
+    {
+      "name": "anas",
+      "email": "anas@gmail.com",
+      "password": "anas@123",
+      "phone": "9744261969",
+      "id": "i9ctiIjOrOM"
     }
   ],
-  "orders": [],
-  "wishlists": [],
-  "carts": [],
+  "orders": [
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "id": "7",
+          "name": "Logitech POP Icon Keys",
+          "brand": "Logitech",
+          "sku": "",
+          "category": "keyboards",
+          "subCategory": "wireless",
+          "price": 5995,
+          "originalPrice": 7495,
+          "discount": 20,
+          "rating": null,
+          "reviews": null,
+          "inStock": true,
+          "stockQuantity": 12,
+          "image": "/images/logitech-pop-icon-keys.jpg",
+          "images": [],
+          "description": "Add an extra pop to your desk with POP Icon Keys, a compact keyboard with a bold aesthetic, great comfy typing, and customizable Action Keys.",
+          "switches": [],
+          "colors": ["Rose & Off White"],
+          "productId": "7",
+          "quantity": 1
+        }
+      ],
+      "total": 5995,
+      "address": "Kozhikkode",
+      "date": "2026-11-28T08:43:10.180Z",
+      "status": "delivered",
+      "id": "buHfVLLYkS4"
+    },
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "id": "5",
+          "name": "Keychron M5 Wireless Ergonomic Mouse",
+          "brand": "Keychron",
+          "sku": "M5-A23",
+          "category": "mice",
+          "subCategory": "wireless",
+          "price": 8799,
+          "originalPrice": 11999,
+          "discount": 27,
+          "rating": 5,
+          "reviews": 1,
+          "inStock": true,
+          "stockQuantity": 10,
+          "image": "/images/keychron-m5.jpg",
+          "images": [],
+          "description": "Keychron M5 Wireless Ergonomic Mouse has the best PixArt 3950 sensor. It supports 2.4 GHz, Bluetooth, and a USB wired connection. Sensor: PixArt 3950 (8K Polling Rate).",
+          "switches": [],
+          "colors": ["Black"],
+          "productId": "5",
+          "quantity": 1
+        }
+      ],
+      "total": 8799,
+      "address": "kozhikkode",
+      "date": "2026-11-28T08:52:26.213Z",
+      "status": "delivered",
+      "id": "okMbdaMRS_E"
+    },
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "id": "2",
+          "name": "Keychron K2 HE Wireless Magnetic Switch Custom Keyboard",
+          "brand": "Keychron",
+          "sku": "K2H-F1",
+          "category": "keyboards",
+          "subCategory": "gaming",
+          "price": 20999,
+          "originalPrice": 57999,
+          "discount": 64,
+          "rating": 5,
+          "reviews": 13,
+          "inStock": true,
+          "stockQuantity": 7,
+          "image": "/images/keychron-k2-he.jpg",
+          "images": [],
+          "description": "Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches.",
+          "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+          "colors": ["Black"],
+          "productId": "2",
+          "quantity": 1
+        }
+      ],
+      "total": 20999,
+      "address": "kottakkal,malappuram",
+      "date": "2026-12-01T04:45:35.841Z",
+      "status": "delivered",
+      "id": "XZgMeF9is0g"
+    },
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "id": "1",
+          "name": "Keychron K2 Wireless Mechanical Keyboard (Version 3)",
+          "brand": "Keychron",
+          "sku": "K2-A1",
+          "category": "keyboards",
+          "subCategory": "wireless",
+          "price": 9000,
+          "originalPrice": 25800,
+          "discount": 65,
+          "rating": 5,
+          "reviews": 948,
+          "inStock": true,
+          "stockQuantity": 7,
+          "image": "/images/keychron-k2.jpg",
+          "images": [],
+          "description": "Wireless mechanical keyboard with white backlight.",
+          "switches": ["Gateron G Pro Red", "Gateron G Pro Brown"],
+          "colors": [],
+          "productId": "1",
+          "quantity": 1
+        }
+      ],
+      "total": 9000,
+      "address": "puthanathani",
+      "date": "2026-12-02T04:13:15.601Z",
+      "status": "cancelled",
+      "id": "WojmX-8VlyM"
+    },
+    {
+      "userId": "i9ctiIjOrOM",
+      "items": [
+        {
+          "id": "1",
+          "name": "Keychron K2 Wireless Mechanical Keyboard (Version 3)",
+          "brand": "Keychron",
+          "sku": "K2-A1",
+          "category": "keyboards",
+          "subCategory": "wireless",
+          "price": 8999,
+          "originalPrice": 25800,
+          "discount": 65,
+          "rating": 5,
+          "reviews": 948,
+          "inStock": true,
+          "stockQuantity": 7,
+          "image": "/images/keychron-k2.jpg",
+          "images": [],
+          "description": "Wireless mechanical keyboard with white backlight.",
+          "switches": ["Gateron G Pro Red", "Gateron G Pro Brown"],
+          "colors": [],
+          "isDeleted": false,
+          "productId": "1",
+          "quantity": 1
+        }
+      ],
+      "total": 8999,
+      "address": "kottakkal,malappuram",
+      "date": "2026-12-06T15:33:40.605Z",
+      "status": "shipped",
+      "id": "1YGzYAu56y8"
+    },
+    {
+      "userId": "i9ctiIjOrOM",
+      "items": [
+        {
+          "id": "5",
+          "name": "Keychron M5 Wireless Ergonomic Mouse",
+          "brand": "Keychron",
+          "sku": "M5-A23",
+          "category": "mice",
+          "subCategory": "wireless",
+          "price": 8799,
+          "originalPrice": 11999,
+          "discount": 27,
+          "rating": 5,
+          "reviews": 1,
+          "inStock": true,
+          "stockQuantity": 10,
+          "image": "/images/keychron-m5.jpg",
+          "images": [],
+          "description": "Keychron M5 Wireless Ergonomic Mouse has the best PixArt 3950 sensor. It supports 2.4 GHz, Bluetooth, and a USB wired connection. Sensor: PixArt 3950 (8K Polling Rate).",
+          "switches": [],
+          "colors": ["Black"],
+          "productId": "5",
+          "quantity": 1
+        }
+      ],
+      "total": 8799,
+      "address": "kottakkal,malappuram",
+      "date": "2026-12-06T15:34:57.791Z",
+      "status": "placed",
+      "id": "emq0VTYaMIQ"
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "id": "3",
+          "name": "Keychron K10 HE Wireless Magnetic Switch Custom Keyboard",
+          "brand": "Keychron",
+          "sku": "K10H-F1-IN",
+          "category": "keyboards",
+          "subCategory": "gaming",
+          "price": 22499,
+          "originalPrice": 59999,
+          "discount": 63,
+          "rating": null,
+          "reviews": null,
+          "inStock": true,
+          "stockQuantity": 8,
+          "image": "/images/keychron-k10-he.jpg",
+          "images": [],
+          "description": "Full-size Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches, available in Black and White.",
+          "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+          "colors": ["Black", "White"]
+        }
+      ],
+      "id": "IiSxq_44tn8"
+    },
+    {
+      "userId": "9lVCb7Vg5jM",
+      "items": [],
+      "id": "zlHl97fvyUk"
+    },
+    {
+      "userId": "T6CPlKyeiys",
+      "items": [
+        {
+          "id": "2",
+          "name": "Keychron K2 HE Wireless Magnetic Switch Custom Keyboard",
+          "brand": "Keychron",
+          "sku": "K2H-F1",
+          "category": "keyboards",
+          "subCategory": "gaming",
+          "price": 20999,
+          "originalPrice": 57999,
+          "discount": 64,
+          "rating": 5,
+          "reviews": 13,
+          "inStock": true,
+          "stockQuantity": 7,
+          "image": "/images/keychron-k2-he.jpg",
+          "images": [],
+          "description": "Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches.",
+          "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+          "colors": ["Black"]
+        }
+      ],
+      "id": "-MS_BErftgY"
+    },
+    {
+      "userId": "i9ctiIjOrOM",
+      "items": [
+        {
+          "id": "3",
+          "name": "Keychron K10 HE Wireless Magnetic Switch Custom Keyboard",
+          "brand": "Keychron",
+          "sku": "K10H-F1-IN",
+          "category": "keyboards",
+          "subCategory": "gaming",
+          "price": 22499,
+          "originalPrice": 59999,
+          "discount": 63,
+          "rating": null,
+          "reviews": null,
+          "inStock": true,
+          "stockQuantity": 8,
+          "image": "/images/keychron-k10-he.jpg",
+          "images": [],
+          "description": "Full-size Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches, available in Black and White.",
+          "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+          "colors": ["Black", "White"]
+        },
+        {
+          "id": "2",
+          "name": "Keychron K2 HE Wireless Magnetic Switch Custom Keyboard",
+          "brand": "Keychron",
+          "sku": "K2H-F1",
+          "category": "keyboards",
+          "subCategory": "gaming",
+          "price": 20999,
+          "originalPrice": 57999,
+          "discount": 64,
+          "rating": 5,
+          "reviews": 13,
+          "inStock": true,
+          "stockQuantity": 7,
+          "image": "/images/keychron-k2-he.jpg",
+          "images": [],
+          "description": "Special Edition wireless custom keyboard with Gateron Double-Rail Magnetic Nebula switches.",
+          "switches": ["Gateron Double-Rail Magnetic Nebula Switch"],
+          "colors": ["Black"]
+        }
+      ],
+      "id": "lbSgY9NEAu4"
+    }
+  ],
+  "carts": [
+    {
+      "userId": "gcBaS0Cx7vg",
+      "items": [],
+      "id": "E2KZnm5atNk"
+    },
+    {
+      "userId": "gcBaS0Cx7vg",
+      "items": [],
+      "id": "uny-1e3KCjE"
+    },
+    {
+      "userId": "9_ku8DiMb04",
+      "items": [
+        {
+          "productId": "4",
+          "quantity": 1
+        }
+      ],
+      "id": "HRV0KQMHiq4"
+    },
+    {
+      "userId": "9lVCb7Vg5jM",
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 3
+        },
+        {
+          "productId": "8",
+          "quantity": 2
+        },
+        {
+          "productId": "1",
+          "quantity": 1
+        }
+      ],
+      "id": "tGGp0mOYGro"
+    },
+    {
+      "userId": "T6CPlKyeiys",
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 5
+        }
+      ],
+      "id": "6MobIdOR9QA"
+    },
+    {
+      "userId": "i9ctiIjOrOM",
+      "items": [
+        {
+          "productId": "6",
+          "quantity": 1
+        },
+        {
+          "productId": "8",
+          "quantity": 1
+        }
+      ],
+      "id": "TISRTXGzcAw"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

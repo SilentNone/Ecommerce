@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { useNavigate, Link } from "react-router-dom";
 import toast from "react-hot-toast";
+
 import { clearCart } from "../redux/slices/cartSlice";
 import { createOrder } from "../redux/slices/orderSlice";
 
@@ -11,19 +12,41 @@ function Checkout() {
 
   const user = useSelector((state) => state.auth.user);
   const items = useSelector((state) => state.cart.items);
+  const products = useSelector((state) => state.products.products);
 
   const [address, setAddress] = useState(user?.address || "");
   const [placing, setPlacing] = useState(false);
 
-  const total = items.reduce(
-    (sum, item) => sum + item.price * item.quantity,
+  // Match cart items with complete product details
+  const cartProducts = items.map((item) => {
+    const product = products.find(
+      (product) => String(product.id) === String(item.productId),
+    );
+
+    return {
+      ...product,
+      productId: item.productId,
+      quantity: item.quantity,
+    };
+  });
+
+  // Calculate total
+  const total = cartProducts.reduce(
+    (sum, item) => sum + (Number(item.price) || 0) * item.quantity,
     0,
   );
+
+  const canCheckout =
+    cartProducts.length > 0 &&
+    cartProducts.every(
+      (item) => item.id && item.inStock && Number(item.price) > 0,
+    );
 
   if (items.length === 0 && !placing) {
     return (
       <div className="min-h-screen pt-32 text-center text-white">
         <p>Your cart is empty.</p>
+
         <Link
           to="/shop"
           className="mt-4 inline-block text-violet-400 underline"
@@ -37,6 +60,16 @@ function Checkout() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
+    if (!user?.id) {
+      toast.error("Please login before placing an order");
+      return;
+    }
+
+    if (!canCheckout) {
+      toast.error("Some products are unavailable or out of stock");
+      return;
+    }
+
     if (address.trim().length < 10) {
       toast.error("Please enter your full shipping address");
       return;
@@ -48,7 +81,7 @@ function Checkout() {
       await dispatch(
         createOrder({
           userId: user.id,
-          items,
+          items: cartProducts,
           total,
           address: address.trim(),
           date: new Date().toISOString(),
@@ -57,8 +90,9 @@ function Checkout() {
       ).unwrap();
 
       toast.success("Order placed successfully");
-      navigate("/orders");
+
       dispatch(clearCart());
+      navigate("/orders");
     } catch {
       toast.error("Could not place the order. Please try again.");
       setPlacing(false);
@@ -72,15 +106,21 @@ function Checkout() {
       <div className="mt-8 rounded-2xl border border-white/10 bg-zinc-900/50 p-6">
         <h2 className="mb-4 text-lg font-semibold">Order Summary</h2>
 
-        {items.map((item) => (
+        {cartProducts.map((item) => (
           <div
-            key={item.id}
+            key={item.productId}
             className="flex justify-between py-2 text-gray-300"
           >
             <span>
-              {item.name} x {item.quantity}
+              {item.name || "Product unavailable"} x {item.quantity}
             </span>
-            <span>₹{(item.price * item.quantity).toLocaleString("en-IN")}</span>
+
+            <span>
+              ₹
+              {((Number(item.price) || 0) * item.quantity).toLocaleString(
+                "en-IN",
+              )}
+            </span>
           </div>
         ))}
 
@@ -102,11 +142,17 @@ function Checkout() {
 
         <button
           type="submit"
-          disabled={placing}
+          disabled={placing || !canCheckout}
           className="w-full rounded-xl bg-gradient-to-r from-violet-500 to-fuchsia-500 py-4 font-semibold disabled:opacity-50"
         >
           {placing ? "Placing order..." : "Place Order"}
         </button>
+
+        {!canCheckout && (
+          <p className="text-center text-xs text-amber-400">
+            Some products are unavailable or out of stock.
+          </p>
+        )}
       </form>
     </div>
   );

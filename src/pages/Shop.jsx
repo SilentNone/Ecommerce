@@ -26,12 +26,15 @@ function Shop() {
   const [page, setPage] = useState(1);
 
   const { products, loading, error } = useSelector((state) => state.products);
-
   useEffect(() => {
-    if (products.length === 0) {
+    dispatch(getProducts());
+
+    const interval = setInterval(() => {
       dispatch(getProducts());
-    }
-  }, [dispatch, products.length]);
+    }, 5000);
+
+    return () => clearInterval(interval);
+  }, [dispatch]);
 
   useEffect(() => {
     setCategory(urlCategory || "all");
@@ -42,6 +45,7 @@ function Shop() {
   }, [search, sort, category]);
 
   const filtered = products
+    .filter((product) => product.isDeleted !== true)
     .filter((product) => {
       const matchesCategory =
         category === "all" || product.category === category;

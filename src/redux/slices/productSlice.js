@@ -3,7 +3,6 @@ import { fetchProducts } from "../../services/productService";
 import {
   addProducts,
   updateProduct,
-  deleteProduct,
 } from "../../admin/services/adminProductService";
 
 export const getProducts = createAsyncThunk(
@@ -24,7 +23,7 @@ export const editProduct = createAsyncThunk(
 
 export const removeProduct = createAsyncThunk(
   "products/removeProduct",
-  async (id) => await deleteProduct(id),
+  async (id) => await updateProduct(id, { isDeleted: true }),
 );
 
 const productSlice = createSlice({
@@ -70,7 +69,13 @@ const productSlice = createSlice({
       })
 
       .addCase(removeProduct.fulfilled, (state, action) => {
-        state.products = state.products.filter((p) => p.id !== action.payload);
+        const index = state.products.findIndex(
+          (p) => p.id === action.payload.id,
+        );
+
+        if (index !== -1) {
+          state.products[index] = action.payload;
+        }
       });
   },
 });

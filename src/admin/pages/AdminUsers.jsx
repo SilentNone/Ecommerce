@@ -59,7 +59,11 @@ function AdminUsers() {
               {customers.map((user) => (
                 <tr
                   key={user.id}
-                  className="border-t border-white/10 hover:bg-white/5"
+                  className={`border-t border-white/10 ${
+                    user.blocked
+                      ? "bg-red-500/10 hover:bg-red-500/20"
+                      : "hover:bg-white/5"
+                  }`}
                 >
                   <td className="px-4 py-3 font-medium">{user.name}</td>
                   <td className="px-4 py-3 text-gray-300">{user.email}</td>

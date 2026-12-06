@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { Link, useNavigate } from "react-router-dom";
+import { Eye, EyeOff } from "lucide-react";
 import toast from "react-hot-toast";
 import { register } from "../redux/slices/authSlice";
 import {
@@ -25,7 +26,10 @@ function Register() {
     password: "",
     confirmPassword: "",
   });
+
   const [formError, setFormError] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -46,6 +50,7 @@ function Register() {
     }
 
     const passwordError = getPasswordError(form.password);
+
     if (passwordError) {
       setFormError(passwordError);
       return;
@@ -68,15 +73,14 @@ function Register() {
 
       toast.success("Account created. Welcome to GLIDE!");
       navigate("/");
-    } catch {
-      
-    }
+    } catch {}
   };
 
   return (
     <div className="flex min-h-screen w-full items-center justify-center bg-[#090909] px-4 py-12 text-white">
       <div className="w-full max-w-md rounded-2xl border border-white/10 bg-[#111] p-8">
         <h1 className="text-3xl font-bold">Create Account</h1>
+
         <p className="mt-2 text-sm text-gray-400">
           Join GLIDE and upgrade your desk setup.
         </p>
@@ -108,34 +112,61 @@ function Register() {
             placeholder="Phone number (10 digits)"
             value={form.phone}
             onChange={handleChange}
+            required
             className={inputClass}
           />
 
-          <input
-            name="password"
-            type="password"
-            placeholder="Password"
-            value={form.password}
-            onChange={handleChange}
-            required
-            minLength={8}
-            className={inputClass}
-          />
+          <div className="relative">
+            <input
+              name="password"
+              type={showPassword ? "text" : "password"}
+              placeholder="Password"
+              value={form.password}
+              onChange={handleChange}
+              required
+              minLength={8}
+              className={`${inputClass} pr-12`}
+            />
+
+            <button
+              type="button"
+              onClick={() => setShowPassword(!showPassword)}
+              className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+              aria-label={showPassword ? "Hide password" : "Show password"}
+            >
+              {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+            </button>
+          </div>
 
           <p className="text-xs text-gray-500">
             Password: 8+ characters, with a letter and a number.
           </p>
 
-          <input
-            name="confirmPassword"
-            type="password"
-            placeholder="Confirm password"
-            value={form.confirmPassword}
-            onChange={handleChange}
-            required
-            minLength={8}
-            className={inputClass}
-          />
+          <div className="relative">
+            <input
+              name="confirmPassword"
+              type={showConfirmPassword ? "text" : "password"}
+              placeholder="Confirm password"
+              value={form.confirmPassword}
+              onChange={handleChange}
+              required
+              minLength={8}
+              className={`${inputClass} pr-12`}
+            />
+
+            <button
+              type="button"
+              onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+              className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+              aria-label={
+                showConfirmPassword
+                  ? "Hide confirm password"
+                  : "Show confirm password"
+              }
+            >
+              {showConfirmPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+            </button>
+          </div>
 
           {(formError || error) && (
             <p className="text-sm text-red-400">{formError || error}</p>

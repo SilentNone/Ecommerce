@@ -20,7 +20,7 @@ import AdminUsers from "../admin/pages/AdminUsers";
 import AdminOrders from "../admin/pages/AdminOrders";
 import AdminRoute from "./AdminRoute";
 import Dashboard from "../admin/pages/Dashboard";
-
+import AdminProfile from "../admin/pages/AdminProfile";
 function AppRoutes() {
   return (
     <Routes>
@@ -52,6 +52,7 @@ function AppRoutes() {
           <Route path="products" element={<AdminProducts />} />
           <Route path="users" element={<AdminUsers />} />
           <Route path="orders" element={<AdminOrders />} />
+          <Route path="profile" element={<AdminProfile />} />
         </Route>
       </Route>
     </Routes>
