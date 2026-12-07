@@ -7,7 +7,7 @@ import orderReducer from "./slices/orderSlice";
 import adminReducer from "../admin/redux/slices/adminSlice";
 import userReducer from "../admin/redux/slices/adminUserSlice";
 import adminOrderReducer from "../admin/redux/slices/adminOrderSlice";
-
+import categoryReducer from "./slices/categorySlice";
 const store = configureStore({
   reducer: {
     products: productReducer,
@@ -18,8 +18,8 @@ const store = configureStore({
     admin: adminReducer,
     users: userReducer,
     adminOrders: adminOrderReducer,
+    categories: categoryReducer,
   },
 });
-
 
 export default store;

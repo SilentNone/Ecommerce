@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useParams, useSearchParams } from "react-router-dom";
 import { getProducts } from "../redux/slices/productSlice";
+import { getCategories } from "../redux/slices/categorySlice";
 import ProductCard from "../components/ProductCard";
-import { categories } from "../constants/categories";
 import { Search } from "lucide-react";
 
 const PER_PAGE = 8;
@@ -15,17 +15,22 @@ function Shop() {
   const urlSearch = searchParams.get("search") || "";
 
   const [search, setSearch] = useState(urlSearch);
-
-  useEffect(() => {
-    setSearch(urlSearch);
-  }, [urlSearch]);
-  const dispatch = useDispatch();
-
   const [sort, setSort] = useState("default");
   const [category, setCategory] = useState(urlCategory || "all");
   const [page, setPage] = useState(1);
 
+  const dispatch = useDispatch();
+
   const { products, loading, error } = useSelector((state) => state.products);
+
+  const { categories, loading: categoryLoading } = useSelector(
+    (state) => state.categories,
+  );
+
+  useEffect(() => {
+    setSearch(urlSearch);
+  }, [urlSearch]);
+
   useEffect(() => {
     dispatch(getProducts());
 
@@ -34,6 +39,10 @@ function Shop() {
     }, 5000);
 
     return () => clearInterval(interval);
+  }, [dispatch]);
+
+  useEffect(() => {
+    dispatch(getCategories());
   }, [dispatch]);
 
   useEffect(() => {
@@ -79,7 +88,7 @@ function Shop() {
   const categoryName =
     category === "all"
       ? "All Products"
-      : categories.find((item) => item.slug === category)?.name ||
+      : categories.find((item) => item.value === category)?.name ||
         category.replaceAll("-", " ");
 
   return (
@@ -133,10 +142,10 @@ function Shop() {
 
         {categories.map((item) => (
           <button
-            key={item.slug}
-            onClick={() => setCategory(item.slug)}
+            key={item.id}
+            onClick={() => setCategory(item.value)}
             className={`rounded-full border px-5 py-2 text-sm transition ${
-              category === item.slug
+              category === item.value
                 ? "border-white bg-white text-black"
                 : "border-white/10 text-gray-400 hover:border-white hover:text-white"
             }`}
@@ -145,6 +154,10 @@ function Shop() {
           </button>
         ))}
       </div>
+
+      {categoryLoading && (
+        <p className="mt-3 text-sm text-gray-400">Loading categories...</p>
+      )}
 
       {(loading || (products.length === 0 && !error)) && (
         <p className="mt-12 text-gray-400">Loading products...</p>

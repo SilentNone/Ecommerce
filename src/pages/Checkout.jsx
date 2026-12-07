@@ -17,7 +17,7 @@ function Checkout() {
   const [address, setAddress] = useState(user?.address || "");
   const [placing, setPlacing] = useState(false);
 
-  // Match cart items with complete product details
+  
   const cartProducts = items.map((item) => {
     const product = products.find(
       (product) => String(product.id) === String(item.productId),
@@ -30,7 +30,7 @@ function Checkout() {
     };
   });
 
-  // Calculate total
+  
   const total = cartProducts.reduce(
     (sum, item) => sum + (Number(item.price) || 0) * item.quantity,
     0,

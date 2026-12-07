@@ -30,14 +30,12 @@ function Cart() {
   const products = useSelector((state) => state.products.products);
   const productsLoading = useSelector((state) => state.products.loading);
 
-  // Fetch products when the cart page opens or refreshes
   useEffect(() => {
     if (products.length === 0 && !productsLoading) {
       dispatch(getProducts());
     }
   }, [dispatch, products.length, productsLoading]);
 
-  // Find complete product details for each cart item
   const cartProducts = items.map((item) => {
     const product = products.find(
       (product) => String(product.id) === String(item.productId),
@@ -75,7 +73,6 @@ function Cart() {
     toast.success("Cart cleared");
   };
 
-  // Show loading while cart or product data is being fetched
   if (
     cartLoading ||
     !cartLoaded ||
@@ -119,7 +116,6 @@ function Cart() {
           </Link>
         </div>
 
-        {/* Empty Cart */}
         {items.length === 0 ? (
           <div className="flex min-h-[400px] flex-col items-center justify-center rounded-3xl border border-white/10 bg-zinc-900/30 text-center">
             <div className="flex h-24 w-24 items-center justify-center rounded-full border border-white/10 bg-white/5">
@@ -141,14 +137,12 @@ function Cart() {
           </div>
         ) : (
           <div className="grid gap-8 lg:grid-cols-3">
-            {/* Cart Items */}
             <div className="space-y-5 lg:col-span-2">
               {cartProducts.map((item, index) => {
                 const maxStockReached =
                   typeof item.stockQuantity === "number" &&
                   item.quantity >= item.stockQuantity;
 
-                // Product not found in database
                 if (!item.id) {
                   return (
                     <div
@@ -202,7 +196,6 @@ function Cart() {
                           : "Price unavailable"}
                       </p>
 
-                      {/* Quantity Controls */}
                       <div className="mt-5 flex items-center gap-4">
                         <button
                           onClick={() =>
@@ -241,7 +234,6 @@ function Cart() {
                       </div>
                     </div>
 
-                    {/* Price and Remove */}
                     <div className="flex items-center justify-between sm:flex-col sm:items-end">
                       <p className="text-lg font-semibold">
                         ₹

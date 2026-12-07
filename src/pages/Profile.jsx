@@ -34,7 +34,6 @@ function Profile() {
 
   const [passMessage, setPassMessage] = useState("");
 
-  // NEW: Separate states to control visibility of each password field
   const [showCurrentPassword, setShowCurrentPassword] = useState(false);
   const [showNewPassword, setShowNewPassword] = useState(false);
 
@@ -42,7 +41,7 @@ function Profile() {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  // Existing function: updates name, email, phone and address
+  
   const handleSave = async (e) => {
     e.preventDefault();
     setMessage("");
@@ -66,7 +65,7 @@ function Profile() {
     }
   };
 
-  // Existing function: checks current password and updates it
+
   const handlePassword = async (e) => {
     e.preventDefault();
     setPassMessage("");
@@ -95,7 +94,7 @@ function Profile() {
 
       setPasswords({ current: "", next: "" });
 
-      // NEW: Hide both passwords after a successful password change
+     
       setShowCurrentPassword(false);
       setShowNewPassword(false);
 
@@ -124,7 +123,7 @@ function Profile() {
 
       <h1 className="text-3xl font-bold">My Profile</h1>
 
-      {/* PROFILE DETAILS: name, email, phone and address */}
+     
       <form onSubmit={handleSave} className="mt-6 space-y-4">
         <input
           name="name"
@@ -175,7 +174,7 @@ function Profile() {
       <h2 className="mt-12 text-xl font-semibold">Settings: Change Password</h2>
 
       <form onSubmit={handlePassword} className="mt-4 space-y-4">
-        {/* NEW: Current password input with independent eye toggle */}
+      
         <div className="relative">
           <input
             type={showCurrentPassword ? "text" : "password"}
@@ -202,7 +201,7 @@ function Profile() {
           </button>
         </div>
 
-        {/* NEW: New password input with its own independent eye toggle */}
+        
         <div className="relative">
           <input
             type={showNewPassword ? "text" : "password"}
